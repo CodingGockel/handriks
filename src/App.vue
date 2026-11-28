@@ -5,7 +5,7 @@ import Adventcalendar from './components/Adventcalendar.vue';
 import Background from './components/Background.vue';
 
 //Weihnachten140978
-const PASSWORD_HASH = "";
+const PASSWORD_HASH = "166dbd287c55796da38e1b1f7e118f2f9093ce537b1b9d6cd0e7f6f9ed1cf0c7";
 
 const inputPassword = ref("");
 const authenticated = ref(false);
@@ -20,7 +20,7 @@ async function hashString(str) {
 
 async function checkPassword() {
   const hash = await hashString(inputPassword.value);
-  if (true) {
+  if (hash === PASSWORD_HASH) {
     authenticated.value = true;
     sessionStorage.setItem("advent_calendar_auth", "true");
   } else {

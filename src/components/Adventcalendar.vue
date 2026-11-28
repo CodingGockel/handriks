@@ -27,7 +27,7 @@ const originRect = ref(null)
 const modalCloseTick = ref(0) // erhöht sich beim Schließen des Overlays
 
 // Gewünschten Monat setzen (1-12)
-const activeMonth = 11
+const activeMonth = 12
 
 function openDoor(payload) {
   selectedDoor.value = payload.content
