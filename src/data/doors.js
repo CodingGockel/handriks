@@ -5,7 +5,12 @@ export const doors = [
     subtitle: "",
     description: "",
     backgroundImg: "images/background/1.jpeg",
-   body: [],
+   body: [
+    "Guten Morgen ihr beiden:)",
+    "Ich habe mir gedacht wieder einen Bilder-Adventskalender für euch zumachen. Habe mal ein paar Bilder aus den „letzten“ Jahren von uns dreien rausgesucht.",
+    "Das heutige ist vom 28.06.2015. also schon über 10 Jahre alt;) da sind wir glaube ich auf dem Uniriesen.",
+    "Ich wünsche euch einen schönen Tag heute und hoffe ihr freut euch:)"
+   ],
     images: [
       {
         src: "images/background/1.jpeg",
