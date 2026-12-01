@@ -25,7 +25,12 @@ export const doors = [
     subtitle: "",
     description: "",
     backgroundImg: "images/background/2.jpeg",
-    body: [],
+    body: [
+"Heute ist schon Bergfest, die Woche ist fast um. Das Bild ist vom 09.02.2016, also schon sehr lange her. Damals sind wir noch mit Jan und Silke und allen anderen Skifahren gewesen, und auch wenn es anstrengend war, fand ich es immer toll…",
+"Ich wünsche euch einen schönen Mittwoch:)",
+"Und Karel: Ich wünsche dir eine gute Besserung:)"
+
+    ],
     images: [
       {
         src: "images/background/2.jpeg",
